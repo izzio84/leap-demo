@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "codiceFiscale": "RSSMRA80A01H501Z",
+      "nome": "Mario",
+      "cognome": "Rossi",
+      "email": "mario.rossi@difesa.it",
+      "grado": "Tenente Colonnello",
+      "forzaArmata": "Esercito Italiano",
+      "enteAppartenenza": "SME001",
+      "enteDescrizione": "Stato Maggiore Esercito - Reparto Operazioni",
+      "dn": "cn=Mario Rossi,ou=Esercito,ou=Users,dc=difesa,dc=it"
+    },
+    {
+      "id": 2,
+      "codiceFiscale": "BNCGNN75B15F205W",
+      "nome": "Giovanna",
+      "cognome": "Bianchi",
+      "email": "giovanna.bianchi@marina.difesa.it",
+      "grado": "Capitano di Fregata",
+      "forzaArmata": "Marina Militare",
+      "enteAppartenenza": "MM002",
+      "enteDescrizione": "Marina Militare - Comando in Capo",
+      "dn": "cn=Giovanna Bianchi,ou=Marina,ou=Users,dc=difesa,dc=it"
+    },
+    {
+      "id": 3,
+      "codiceFiscale": "VRDLCA70C20D612T",
+      "nome": "Luca",
+      "cognome": "Verdi",
+      "email": "luca.verdi@aeronautica.difesa.it",
+      "grado": "Maggiore",
+      "forzaArmata": "Aeronautica Militare",
+      "enteAppartenenza": "AM003",
+      "enteDescrizione": "Aeronautica Militare - Comando Squadra Aerea",
+      "dn": "cn=Luca Verdi,ou=Aeronautica,ou=Users,dc=difesa,dc=it"
+    },
+    {
+      "id": 4,
+      "codiceFiscale": "NRISAN85D30L219Y",
+      "nome": "Anna",
+      "cognome": "Neri",
+      "email": "anna.neri@carabinieri.it",
+      "grado": "Capitano",
+      "forzaArmata": "Arma dei Carabinieri",
+      "enteAppartenenza": "CC004",
+      "enteDescrizione": "Comando Generale Arma dei Carabinieri",
+      "dn": "cn=Anna Neri,ou=Carabinieri,ou=Users,dc=difesa,dc=it"
+    },
+    {
+      "id": 5,
+      "codiceFiscale": "FRRPLA65E10A662K",
+      "nome": "Paolo",
+      "cognome": "Ferrari",
+      "email": "paolo.ferrari@gdf.it",
+      "grado": "Tenente",
+      "forzaArmata": "Guardia di Finanza",
+      "enteAppartenenza": "GDF005",
+      "enteDescrizione": "Comando Generale Guardia di Finanza",
+      "dn": "cn=Paolo Ferrari,ou=GuardiaFinanza,ou=Users,dc=difesa,dc=it"
+    },
+    {
+      "id": 6,
+      "codiceFiscale": "CSTMRT90F25H501P",
+      "nome": "Marta",
+      "cognome": "Costa",
+      "email": "marta.costa@smd.difesa.it",
+      "grado": "Primo Luogotenente",
+      "forzaArmata": "Stato Maggiore Difesa",
+      "enteAppartenenza": "SMD006",
+      "enteDescrizione": "Stato Maggiore della Difesa - Vice Capo Reparto",
+      "dn": "cn=Marta Costa,ou=SMD,ou=Users,dc=difesa,dc=it"
+    }
+  ]
+}
